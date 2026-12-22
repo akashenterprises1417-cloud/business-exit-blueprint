@@ -53,10 +53,23 @@ const faqs = [
   ["What software will I need?", "A PDF reader and software that opens Excel and Word files."],
 ];
 
-const mockups = [
-  { type: "PDF", title: "Master Guide", accent: "border-gold" },
-  { type: "Excel", title: "Readiness Workbook", accent: "border-emerald-700" },
-  { type: "Word", title: "Editable Templates", accent: "border-blue-700" },
+const guidePreview = [
+  "Understanding Your Exit Goals",
+  "Business Exit Readiness",
+  "Financial Records Preparation",
+  "Reducing Owner Dependency",
+];
+
+const scoreRows = [
+  ["Financial Performance", "3 years of statements", "80"],
+  ["Cash Flow Tracking", "Monthly log started", "70"],
+  ["Owner Dependency", "Key tasks undocumented", "55"],
+];
+
+const wordFields = [
+  ["Company Information", "Example Services LLC, Ohio"],
+  ["Ownership Structure", "Owner A 70%, Owner B 30%"],
+  ["Key Business Assets", "Vehicles, equipment, customer contracts"],
 ];
 
 const button = "inline-block rounded-sm px-6 py-3 font-semibold transition-colors";
@@ -86,6 +99,117 @@ function Brand() {
     <a href="#top" className="font-serif text-lg text-white">
       Business Exit <span className="text-gold">Blueprint™</span>
     </a>
+  );
+}
+
+function Preview({ label, children }: { label: string; children: ReactNode }) {
+  return (
+    <figure className="mx-auto flex w-full min-w-0 max-w-md flex-col">
+      <div className="min-h-[330px] flex-1 overflow-hidden bg-white text-xs leading-5 text-ink shadow-lg">
+        {children}
+      </div>
+      <figcaption className="mt-3 text-sm">{label} (sample preview)</figcaption>
+    </figure>
+  );
+}
+
+function Checks({ items }: { items: [string, boolean][] }) {
+  return (
+    <ul className="mt-2 space-y-1">
+      {items.map(([item, done]) => (
+        <li key={item} className="flex gap-2">
+          <span aria-hidden="true" className="text-gold">{done ? "☑" : "☐"}</span>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function PdfPreview() {
+  return (
+    <Preview label="PDF Master Guide">
+      <div className="h-full border-t-8 border-gold p-5">
+        <p className="border-b border-gold pb-3 font-serif text-xl text-navy">Business Exit Blueprint™</p>
+        <p className="mt-3 font-semibold text-navy">Your preparation roadmap</p>
+        <ol className="mt-2 space-y-2">
+          {guidePreview.map((title, index) => (
+            <li key={title}>
+              <span className="font-semibold text-gold">Chapter 0{index + 1}</span>
+              <span className="block font-serif text-sm text-navy">{title}</span>
+            </li>
+          ))}
+        </ol>
+        <div className="mt-4 bg-mist p-3">
+          <p className="font-semibold text-navy">Starter checklist</p>
+          <Checks items={[
+            ["Write down your preferred exit timeline", true],
+            ["Gather three years of financial statements", false],
+            ["List tasks only the owner performs", false],
+          ]} />
+        </div>
+      </div>
+    </Preview>
+  );
+}
+
+function ExcelPreview() {
+  return (
+    <Preview label="Excel Readiness Workbook">
+      <p className="bg-emerald-800 px-3 py-2 font-semibold text-white">READINESS WORKBOOK</p>
+      <p className="px-3 py-3 font-serif text-base text-navy">Business Readiness Scorecard</p>
+      <table className="w-full border-collapse text-left">
+        <thead className="bg-navy text-white">
+          <tr>
+            {["Area", "Sample note", "Score"].map((heading) => (
+              <th key={heading} scope="col" className="border border-ink/20 p-2">{heading}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {scoreRows.map(([area, note, score]) => (
+            <tr key={area}>
+              <th scope="row" className="border border-ink/20 p-2 font-semibold">{area}</th>
+              <td className="border border-ink/20 p-2">{note}</td>
+              <td className="border border-ink/20 p-2 text-right">{score}</td>
+            </tr>
+          ))}
+          <tr className="bg-gold/20 font-semibold text-navy">
+            <th scope="row" colSpan={2} className="border border-ink/20 p-2">Illustrative readiness score</th>
+            <td className="border border-ink/20 p-2 text-right">68</td>
+          </tr>
+        </tbody>
+      </table>
+      <p className="p-3 text-ink/70">Example scores out of 100. Not a valuation or forecast.</p>
+      <div className="m-3 grid grid-cols-2 gap-2">
+        {["Cash Flow Tracker", "Action Plan", "Revenue Summary", "Document Checklist"].map((item) => (
+          <div key={item} className="border border-emerald-700/30 bg-emerald-50 p-2 text-emerald-900">{item}</div>
+        ))}
+      </div>
+    </Preview>
+  );
+}
+
+function WordPreview() {
+  return (
+    <Preview label="Word Editable Templates">
+      <p className="bg-blue-800 px-3 py-2 font-semibold text-white">EDITABLE PLANNING TEMPLATE</p>
+      <div className="p-5">
+        <p className="text-center font-serif text-base text-navy underline decoration-gold underline-offset-8">Business Exit Planning Worksheet</p>
+        {wordFields.map(([label, value]) => (
+          <div key={label} className="mt-4">
+            <p className="font-semibold text-navy">{label}</p>
+            <p className="border-b border-dashed border-blue-700 py-1 italic">{value}</p>
+          </div>
+        ))}
+        <p className="mt-5 font-semibold text-navy">Buyer Preparation Checklist</p>
+        <Checks items={[
+          ["Organization chart updated", true],
+          ["Major contracts indexed", false],
+          ["Advisor meeting scheduled", false],
+        ]} />
+      </div>
+    </Preview>
   );
 }
 
@@ -140,19 +264,11 @@ export default function Home() {
           </div>
         </section>
 
-        <Section id="product" title="The toolkit at a glance" intro="Illustrative mockups, not actual product files or downloads." tone="bg-mist">
+        <Section id="product" title="The toolkit at a glance" intro="Sample previews with fictional content, not actual product files or downloads." tone="bg-mist">
           <div className="grid gap-8 sm:grid-cols-3">
-            {mockups.map((m) => (
-              <figure key={m.type}>
-                <div aria-hidden="true" className={`aspect-[3/4] border-t-8 ${m.accent} bg-white p-6 shadow-lg`}>
-                  <p className="font-serif text-2xl text-navy">{m.type}</p>
-                  {["w-4/5", "w-full", "w-2/3", "w-11/12", "w-3/4", "w-1/2"].map((w) => (
-                    <div key={w} className={`mt-4 h-2 bg-navy/10 ${w}`} />
-                  ))}
-                </div>
-                <figcaption className="mt-3 text-sm">{m.title} (placeholder preview)</figcaption>
-              </figure>
-            ))}
+            <PdfPreview />
+            <ExcelPreview />
+            <WordPreview />
           </div>
         </Section>
 
