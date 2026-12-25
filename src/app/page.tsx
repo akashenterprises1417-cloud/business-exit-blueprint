@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+﻿import type { ReactNode } from "react";
 
 const nav = [
   ["Product", "#product"],
@@ -94,10 +94,25 @@ function Section({ id, title, intro, tone = "bg-white", children }: SectionProps
   );
 }
 
+
 function Brand() {
   return (
-    <a href="#top" className="font-serif text-lg text-white">
-      Business Exit <span className="text-gold">Blueprint™</span>
+    <a
+      href="#top"
+      className="flex items-center gap-3 font-serif text-lg text-white"
+      aria-label="Business Exit Blueprint home"
+    >
+      <img
+        src="/icon.svg"
+        alt=""
+        className="h-11 w-11 rounded-lg"
+        width={44}
+        height={44}
+      />
+      <span>
+        Business Exit
+        <span className="text-gold"> Blueprint™</span>
+      </span>
     </a>
   );
 }
@@ -118,7 +133,7 @@ function Checks({ items }: { items: [string, boolean][] }) {
     <ul className="mt-2 space-y-1">
       {items.map(([item, done]) => (
         <li key={item} className="flex gap-2">
-          <span aria-hidden="true" className="text-gold">{done ? "☑" : "☐"}</span>
+          <span aria-hidden="true" className="text-gold">{done ? "Γÿæ" : "ΓÿÉ"}</span>
           <span>{item}</span>
         </li>
       ))}
@@ -126,92 +141,208 @@ function Checks({ items }: { items: [string, boolean][] }) {
   );
 }
 
+
+
 function PdfPreview() {
+  const pages = [
+    { src: "/pdf-preview/page-1.png", title: "Cover Page" },
+    { src: "/pdf-preview/page-2.png", title: "Welcome to the Blueprint" },
+    { src: "/pdf-preview/page-3.png", title: "Business Exit Readiness" },
+  ];
+
   return (
-    <Preview label="PDF Master Guide">
-      <div className="h-full border-t-8 border-gold p-5">
-        <p className="border-b border-gold pb-3 font-serif text-xl text-navy">Business Exit Blueprint™</p>
-        <p className="mt-3 font-semibold text-navy">Your preparation roadmap</p>
-        <ol className="mt-2 space-y-2">
-          {guidePreview.map((title, index) => (
-            <li key={title}>
-              <span className="font-semibold text-gold">Chapter 0{index + 1}</span>
-              <span className="block font-serif text-sm text-navy">{title}</span>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-4 bg-mist p-3">
-          <p className="font-semibold text-navy">Starter checklist</p>
-          <Checks items={[
-            ["Write down your preferred exit timeline", true],
-            ["Gather three years of financial statements", false],
-            ["List tasks only the owner performs", false],
-          ]} />
+    <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+      {pages.map((page) => (
+        <figure
+          key={page.src}
+          className="w-full overflow-hidden rounded-lg bg-white shadow-lg"
+        >
+          <a
+            href={page.src}
+            target="_blank"
+            rel="noreferrer"
+            className="block cursor-zoom-in"
+          >
+            <img
+              src={page.src}
+              alt={page.title}
+              className="h-auto w-full border border-gray-200"
+            />
+          </a>
+          <figcaption className="p-3 text-center text-sm text-ink/70">
+            {page.title}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
+
+function ExcelPreview() {
+  const workbookSheets = [
+    "Readiness Scorecard",
+    "Revenue Summary",
+    "Expense Review",
+    "Cash Flow",
+    "Balance Sheet Snapshot",
+    "Owner Adjustments",
+    "Customer Concentration",
+    "Debt & Obligations",
+    "Document Checklist",
+    "Action Plan",
+  ];
+
+  const rows = [
+    ["Financial Performance", "3 years of statements", "80"],
+    ["Cash Flow Tracking", "Monthly log started", "70"],
+    ["Owner Dependency", "Key tasks undocumented", "55"],
+    ["Customer Concentration", "Customer records reviewed", "75"],
+  ];
+
+  return (
+    <Preview label="Excel Readiness Workbook — 10 Worksheets">
+      <div className="min-h-[420px] bg-white text-xs">
+        <div className="bg-emerald-800 p-3 text-sm font-bold text-white">
+          BUSINESS EXIT BLUEPRINT — READINESS WORKBOOK
+        </div>
+
+        <div className="p-4">
+          <h3 className="mb-3 text-lg font-bold text-navy">
+            Business Readiness Scorecard
+          </h3>
+
+          <div className="mb-4 grid grid-cols-2 gap-2">
+            <div className="bg-emerald-50 p-3">
+              <p className="text-gray-600">Sample Readiness Score</p>
+              <p className="text-2xl font-bold text-emerald-800">70/100</p>
+            </div>
+            <div className="bg-blue-50 p-3">
+              <p className="text-gray-600">Workbook Sheets</p>
+              <p className="text-2xl font-bold text-blue-800">10</p>
+            </div>
+          </div>
+
+          <table className="w-full border-collapse text-left">
+            <thead className="bg-navy text-white">
+              <tr>
+                <th className="border p-2">Area</th>
+                <th className="border p-2">Sample Note</th>
+                <th className="border p-2">Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map(([area, note, score]) => (
+                <tr key={area}>
+                  <td className="border p-2 font-semibold">{area}</td>
+                  <td className="border p-2">{note}</td>
+                  <td className="border p-2 text-right">{score}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+
+          <h4 className="mb-2 mt-5 font-bold text-navy">
+            Workbook Worksheets
+          </h4>
+
+          <div className="grid grid-cols-2 gap-2">
+            {workbookSheets.map((sheet, index) => (
+              <div
+                key={sheet}
+                className="border border-emerald-700/30 bg-emerald-50 p-2 text-emerald-900"
+              >
+                <span className="mr-2 font-bold">{index + 1}.</span>
+                {sheet}
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-4 text-gray-500">
+            Illustrative sample data only. Not a valuation or financial forecast.
+          </p>
         </div>
       </div>
     </Preview>
   );
 }
 
-function ExcelPreview() {
+
+function WordPreview() {
+  const templates = [
+    "Exit Goals Statement",
+    "Business Overview",
+    "Organization Chart and Roles",
+    "Standard Operating Procedure",
+    "Key Employee Profile",
+    "Customer Summary",
+    "Vendor Register",
+    "Contract Index",
+    "Asset Inventory",
+    "Document Request List",
+    "Advisor Meeting Agenda",
+    "Risk Log",
+    "Transition Plan",
+    "Communication Plan",
+    "90-Day Action Plan",
+  ];
+
   return (
-    <Preview label="Excel Readiness Workbook">
-      <p className="bg-emerald-800 px-3 py-2 font-semibold text-white">READINESS WORKBOOK</p>
-      <p className="px-3 py-3 font-serif text-base text-navy">Business Readiness Scorecard</p>
-      <table className="w-full border-collapse text-left">
-        <thead className="bg-navy text-white">
-          <tr>
-            {["Area", "Sample note", "Score"].map((heading) => (
-              <th key={heading} scope="col" className="border border-ink/20 p-2">{heading}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {scoreRows.map(([area, note, score]) => (
-            <tr key={area}>
-              <th scope="row" className="border border-ink/20 p-2 font-semibold">{area}</th>
-              <td className="border border-ink/20 p-2">{note}</td>
-              <td className="border border-ink/20 p-2 text-right">{score}</td>
-            </tr>
+    <Preview label="15 Editable Word Templates">
+      <div className="min-h-[420px] bg-white p-5 text-xs">
+        <div className="border-b-4 border-blue-800 pb-3">
+          <p className="text-sm font-bold text-blue-800">
+            BUSINESS EXIT BLUEPRINT
+          </p>
+          <p className="mt-1 text-lg font-bold text-navy">
+            Editable Planning Templates
+          </p>
+          <p className="mt-1 text-gray-500">
+            A structured document toolkit for business owners
+          </p>
+        </div>
+
+        <div className="mt-4 rounded bg-blue-50 p-3">
+          <p className="font-bold text-blue-900">
+            Business Exit Planning Worksheet
+          </p>
+          <p className="mt-2 text-gray-600">
+            Company Name: __________________________
+          </p>
+          <p className="mt-2 text-gray-600">
+            Ownership Structure: ____________________
+          </p>
+          <p className="mt-2 text-gray-600">
+            Preferred Exit Timeline: _________________
+          </p>
+        </div>
+
+        <h4 className="mb-2 mt-5 font-bold text-navy">
+          Included Templates — 15 Documents
+        </h4>
+
+        <div className="space-y-2">
+          {templates.map((template, index) => (
+            <div
+              key={template}
+              className="flex items-center gap-3 border-b border-gray-200 py-2"
+            >
+              <span className="font-bold text-blue-800">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <span className="text-gray-800">{template}</span>
+            </div>
           ))}
-          <tr className="bg-gold/20 font-semibold text-navy">
-            <th scope="row" colSpan={2} className="border border-ink/20 p-2">Illustrative readiness score</th>
-            <td className="border border-ink/20 p-2 text-right">68</td>
-          </tr>
-        </tbody>
-      </table>
-      <p className="p-3 text-ink/70">Example scores out of 100. Not a valuation or forecast.</p>
-      <div className="m-3 grid grid-cols-2 gap-2">
-        {["Cash Flow Tracker", "Action Plan", "Revenue Summary", "Document Checklist"].map((item) => (
-          <div key={item} className="border border-emerald-700/30 bg-emerald-50 p-2 text-emerald-900">{item}</div>
-        ))}
+        </div>
+
+        <p className="mt-4 text-gray-500">
+          Illustrative preview. Editable document files are separate product assets.
+        </p>
       </div>
     </Preview>
   );
 }
 
-function WordPreview() {
-  return (
-    <Preview label="Word Editable Templates">
-      <p className="bg-blue-800 px-3 py-2 font-semibold text-white">EDITABLE PLANNING TEMPLATE</p>
-      <div className="p-5">
-        <p className="text-center font-serif text-base text-navy underline decoration-gold underline-offset-8">Business Exit Planning Worksheet</p>
-        {wordFields.map(([label, value]) => (
-          <div key={label} className="mt-4">
-            <p className="font-semibold text-navy">{label}</p>
-            <p className="border-b border-dashed border-blue-700 py-1 italic">{value}</p>
-          </div>
-        ))}
-        <p className="mt-5 font-semibold text-navy">Buyer Preparation Checklist</p>
-        <Checks items={[
-          ["Organization chart updated", true],
-          ["Major contracts indexed", false],
-          ["Advisor meeting scheduled", false],
-        ]} />
-      </div>
-    </Preview>
-  );
-}
 
 export default function Home() {
   return (
@@ -219,7 +350,8 @@ export default function Home() {
       <header className="sticky top-0 z-10 border-b border-white/10 bg-navy text-sm text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-4">
           <Brand />
-          <nav aria-label="Main" className="flex flex-wrap items-center gap-5 md:gap-8">
+          <nav aria-label="Main" 
+          className="flex flex-wrap items-center gap-5 md:gap-8">
             {nav.map(([label, href]) => (
               <a key={href} href={href} className="py-1 hover:text-gold">{label}</a>
             ))}
@@ -264,13 +396,25 @@ export default function Home() {
           </div>
         </section>
 
-        <Section id="product" title="The toolkit at a glance" intro="Sample previews with fictional content, not actual product files or downloads." tone="bg-mist">
-          <div className="grid gap-8 sm:grid-cols-3">
-            <PdfPreview />
-            <ExcelPreview />
-            <WordPreview />
-          </div>
-        </Section>
+       
+<Section
+  id="product"
+  title="PDF Master Guide — Preview"
+  intro="Explore sample pages from the Business Exit Blueprint Master Guide."
+  tone="bg-mist"
+>
+  <PdfPreview />
+</Section>
+
+<Section
+  title="Explore the Complete Toolkit"
+  intro="The workbook and editable templates help organize your business information."
+>
+  <div className="grid gap-8 md:grid-cols-2">
+    <ExcelPreview />
+    <WordPreview />
+  </div>
+</Section>
 
         <Section title="Exit preparation is hard to do in a hurry">
           <div className="grid gap-8 md:grid-cols-3">
@@ -333,7 +477,23 @@ export default function Home() {
               PDF master guide, Excel workbook and 15 editable Word templates.
               Online checkout is not open yet.
             </p>
-            <a href="#faq" className={`${button} bg-gold text-navy hover:bg-white`}>Read the FAQ</a>
+            
+<div className="flex flex-wrap gap-3">
+  <a
+    href="/checkout"
+    className={`${button} bg-gold text-navy hover:bg-white`}
+  >
+    Preview Checkout
+  </a>
+
+  <a
+    href="#faq"
+    className={`${button} border border-gold text-white hover:bg-white/10`}
+  >
+    Read the FAQ
+  </a>
+</div>
+
           </div>
         </Section>
 
@@ -350,7 +510,7 @@ export default function Home() {
 
         <aside id="disclaimer" aria-label="Educational disclaimer" className="bg-mist px-5 py-10">
           <p className="mx-auto max-w-6xl text-sm leading-7">
-            Educational disclaimer: Business Exit Blueprint™ provides general educational
+            Educational disclaimer: Business Exit BlueprintΓäó provides general educational
             material only. It is not legal, accounting, tax, financial or valuation advice,
             and it does not guarantee a sale, a valuation increase or any financial outcome.
             Consult qualified professionals about your circumstances.
@@ -368,7 +528,7 @@ export default function Home() {
             ))}
             <a href="#disclaimer" className="hover:text-gold">Disclaimer</a>
           </nav>
-          <p>© 2026 Business Exit Blueprint™</p>
+          <p>┬⌐ 2026 Business Exit BlueprintΓäó</p>
         </div>
       </footer>
     </div>

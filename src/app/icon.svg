@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07182a"/>
+      <stop offset="0.55" stop-color="#123d78"/>
+      <stop offset="1" stop-color="#091a30"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0.15" x2="1" y2="0.85">
+      <stop offset="0" stop-color="#b87508"/>
+      <stop offset="0.18" stop-color="#f7c94b"/>
+      <stop offset="0.36" stop-color="#fff3a6"/>
+      <stop offset="0.53" stop-color="#d99a18"/>
+      <stop offset="0.72" stop-color="#ffe06d"/>
+      <stop offset="1" stop-color="#8d5700"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="5" flood-color="#000" flood-opacity=".25"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" rx="152" fill="url(#bg)"/>
+
+  <g fill="url(#gold)" filter="url(#shadow)">
+    <!-- E / upper bowl of B -->
+    <path d="M200 265h83v-83h200c67 0 112 44 112 112 0 48-25 85-65 104 43 18 70 58 70 108 0 71-48 128-117 128H273v-67h180c34 0 57-25 57-61 0-34-23-59-57-59H273v-68h180c34 0 57-24 57-58 0-35-23-59-57-59H332v67H200z"/>
+
+    <!-- precise monogram cuts and bars -->
+    <path d="M190 265h142v67H190zm82 82h208v67H272zm-82 134h183v67H190zm92 82h198v67H282z"/>
+
+    <!-- bottom E bar -->
+    <path d="M190 555h282v67H190zm0-134h230v67H190z"/>
+
+    <!-- left stems and overlaid horizontal geometry -->
+    <path d="M190 265h93v268h-93z"/>
+  </g>
+
+  <!-- central navy cutouts create the interlocking EB silhouette -->
+  <g fill="#12305e">
+    <rect x="332" y="265" width="121" height="67"/>
+    <rect x="332" y="447" width="121" height="67"/>
+  </g>
+
+  <!-- lower gold crossbar -->
+  <rect x="190" y="555" width="282" height="68" fill="url(#gold)"/>
+</svg>
