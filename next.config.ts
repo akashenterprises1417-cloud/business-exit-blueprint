@@ -1,9 +1,17 @@
+
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+
+  enablePrerenderSourceMaps: false,
+
+  experimental: {
+    cpus: 2,
+    webpackMemoryOptimizations: true,
+  },
+
   turbopack: {
     rules: {
       "*.css": {

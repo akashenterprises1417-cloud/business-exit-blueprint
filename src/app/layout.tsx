@@ -3,8 +3,10 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
 
+const BASE_URL = "https://business-exit-blueprint-cu88.vercel.app";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://business-exit-blueprint.vercel.app"),
+  metadataBase: new URL(BASE_URL),
 
   title: {
     default: "Business Exit Blueprint | US Small Business Exit Planning Toolkit",
@@ -29,7 +31,7 @@ export const metadata: Metadata = {
     title: "Business Exit Blueprint",
     description:
       "Organize your business records and prepare for future exit planning with a practical educational toolkit.",
-    url: "https://business-exit-blueprint.vercel.app",
+    url: BASE_URL,
     siteName: "Business Exit Blueprint",
     locale: "en_US",
     type: "website",
