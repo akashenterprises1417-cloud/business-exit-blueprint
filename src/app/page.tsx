@@ -526,7 +526,12 @@ export default function Home() {
             {nav.map(([label, href]) => (
               <a key={href} href={href} className="hover:text-gold">{label}</a>
             ))}
-            <a href="#disclaimer" className="hover:text-gold">Disclaimer</a>
+           
+<a href="#disclaimer" className="hover:text-gold">Disclaimer</a>
+<a href="/privacy" className="hover:text-gold">Privacy Policy</a>
+<a href="/terms" className="hover:text-gold">Terms & Conditions</a>
+<a href="/refund-policy" className="hover:text-gold">Refund Policy</a>
+<a href="/contact" className="hover:text-gold">Contact & Support</a>
           </nav>
           <p>┬⌐ 2026 Business Exit BlueprintΓäó</p>
         </div>
