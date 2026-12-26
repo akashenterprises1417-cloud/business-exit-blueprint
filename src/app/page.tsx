@@ -1,4 +1,11 @@
-﻿import type { ReactNode } from "react";
+﻿import type { Metadata } from "next";
+import type { ReactNode } from "react";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 const nav = [
   ["Product", "#product"],
@@ -510,7 +517,7 @@ export default function Home() {
 
         <aside id="disclaimer" aria-label="Educational disclaimer" className="bg-mist px-5 py-10">
           <p className="mx-auto max-w-6xl text-sm leading-7">
-            Educational disclaimer: Business Exit BlueprintΓäó provides general educational
+            Educational disclaimer: Business Exit Blueprint™ provides general educational
             material only. It is not legal, accounting, tax, financial or valuation advice,
             and it does not guarantee a sale, a valuation increase or any financial outcome.
             Consult qualified professionals about your circumstances.
@@ -533,7 +540,7 @@ export default function Home() {
 <a href="/refund-policy" className="hover:text-gold">Refund Policy</a>
 <a href="/contact" className="hover:text-gold">Contact & Support</a>
           </nav>
-          <p>┬⌐ 2026 Business Exit BlueprintΓäó</p>
+          <p>© 2026 Business Exit Blueprint™</p>
         </div>
       </footer>
     </div>
