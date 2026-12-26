@@ -26,24 +26,49 @@ const steps = [
 ];
 
 const chapters = [
-  "Defining your exit goals", "Exit paths and timing", "Readiness self-assessment",
-  "Organizing financial records", "Understanding cash flow", "Reducing owner dependence",
-  "Documenting operations", "People and key roles", "Customers and revenue concentration",
-  "Contracts and compliance records", "Working with professional advisors", "Your transition action plan",
+  "Understanding Business Exit Readiness",
+  "Choosing Your Exit Objectives",
+  "Understanding Exit Options",
+  "Building Financial Visibility",
+  "Organizing Financial Records",
+  "Understanding Business Valuation",
+  "Reducing Owner Dependency",
+  "Documenting Business Operations",
+  "Strengthening Customer and Supplier Relationships",
+  "Preparing Your Due Diligence Data Room",
+  "Planning Your Ownership Transition",
+  "Your 12-Month Exit Preparation Roadmap",
 ];
 
 const sheets = [
-  "Readiness Scorecard", "Revenue Summary", "Expense Review", "Cash Flow",
-  "Balance Sheet Snapshot", "Owner Adjustments", "Customer Concentration",
-  "Debt & Obligations", "Document Checklist", "Action Plan",
+  "Start Here",
+  "Business Profile",
+  "Financial Summary",
+  "Monthly P&L",
+  "Owner Dependency",
+  "Customer Concentration",
+  "Risk Register",
+  "Document Tracker",
+  "12-Month Plan",
+  "Scenario Model",
 ];
 
 const templates = [
-  "Exit goals statement", "Business overview", "Organization chart and roles",
-  "Standard operating procedure", "Key employee profile", "Customer summary",
-  "Vendor register", "Contract index", "Asset inventory", "Document request list",
-  "Advisor meeting agenda", "Risk log", "Transition plan", "Communication plan",
-  "90-day action plan",
+  "Exit Objectives Brief",
+  "Exit Readiness Scorecard",
+  "Monthly Financial Close Checklist",
+  "Financial Records Index",
+  "Earnings Adjustment Evidence Log",
+  "Owner Dependency Map",
+  "Standard Operating Procedure",
+  "Customer Concentration Review",
+  "Supplier Dependency Review",
+  "Due Diligence Document Request Log",
+  "Risk Register Entry",
+  "12-Month Action Plan",
+  "Adviser Meeting Agenda",
+  "Management Coverage Test",
+  "Stakeholder Communication Planning Sheet",
 ];
 
 const audience = [
@@ -140,7 +165,7 @@ function Checks({ items }: { items: [string, boolean][] }) {
     <ul className="mt-2 space-y-1">
       {items.map(([item, done]) => (
         <li key={item} className="flex gap-2">
-          <span aria-hidden="true" className="text-gold">{done ? "Γÿæ" : "ΓÿÉ"}</span>
+          <span aria-hidden="true" className="text-gold">{done ? "✓" : "○"}</span>
           <span>{item}</span>
         </li>
       ))}
@@ -187,77 +212,38 @@ function PdfPreview() {
 
 
 function ExcelPreview() {
-  const workbookSheets = [
-    "Readiness Scorecard",
-    "Revenue Summary",
-    "Expense Review",
-    "Cash Flow",
-    "Balance Sheet Snapshot",
-    "Owner Adjustments",
-    "Customer Concentration",
-    "Debt & Obligations",
-    "Document Checklist",
-    "Action Plan",
-  ];
-
-  const rows = [
-    ["Financial Performance", "3 years of statements", "80"],
-    ["Cash Flow Tracking", "Monthly log started", "70"],
-    ["Owner Dependency", "Key tasks undocumented", "55"],
-    ["Customer Concentration", "Customer records reviewed", "75"],
-  ];
-
   return (
-    <Preview label="Excel Readiness Workbook — 10 Worksheets">
+    <Preview label="Financial Readiness Workbook — 10 Worksheets">
       <div className="min-h-[420px] bg-white text-xs">
-        <div className="bg-emerald-800 p-3 text-sm font-bold text-white">
-          BUSINESS EXIT BLUEPRINT — READINESS WORKBOOK
+        <div className="bg-navy p-3 text-sm font-bold text-white">
+          BUSINESS EXIT BLUEPRINT — FINANCIAL READINESS WORKBOOK
         </div>
 
         <div className="p-4">
           <h3 className="mb-3 text-lg font-bold text-navy">
-            Business Readiness Scorecard
+            Workbook Overview
           </h3>
 
           <div className="mb-4 grid grid-cols-2 gap-2">
-            <div className="bg-emerald-50 p-3">
-              <p className="text-gray-600">Sample Readiness Score</p>
-              <p className="text-2xl font-bold text-emerald-800">70/100</p>
-            </div>
             <div className="bg-blue-50 p-3">
-              <p className="text-gray-600">Workbook Sheets</p>
+              <p className="text-gray-600">Structured worksheets</p>
               <p className="text-2xl font-bold text-blue-800">10</p>
+            </div>
+            <div className="bg-emerald-50 p-3">
+              <p className="text-gray-600">Planning focus</p>
+              <p className="mt-1 text-sm font-bold text-emerald-800">Records, risks and transition</p>
             </div>
           </div>
 
-          <table className="w-full border-collapse text-left">
-            <thead className="bg-navy text-white">
-              <tr>
-                <th className="border p-2">Area</th>
-                <th className="border p-2">Sample Note</th>
-                <th className="border p-2">Score</th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map(([area, note, score]) => (
-                <tr key={area}>
-                  <td className="border p-2 font-semibold">{area}</td>
-                  <td className="border p-2">{note}</td>
-                  <td className="border p-2 text-right">{score}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-
-          <h4 className="mb-2 mt-5 font-bold text-navy">
-            Workbook Worksheets
+          <h4 className="mb-2 font-bold text-navy">
+            Included Worksheets
           </h4>
 
           <div className="grid grid-cols-2 gap-2">
-            {workbookSheets.map((sheet, index) => (
+            {sheets.map((sheet, index) => (
               <div
                 key={sheet}
-                className="border border-emerald-700/30 bg-emerald-50 p-2 text-emerald-900"
+                className="border border-blue-800/20 bg-blue-50 p-2 text-blue-950"
               >
                 <span className="mr-2 font-bold">{index + 1}.</span>
                 {sheet}
@@ -266,7 +252,7 @@ function ExcelPreview() {
           </div>
 
           <p className="mt-4 text-gray-500">
-            Illustrative sample data only. Not a valuation or financial forecast.
+            Scenario figures are illustrative arithmetic only, not a valuation, forecast or recommendation. Verify inputs against source records and professional advice.
           </p>
         </div>
       </div>
@@ -276,24 +262,6 @@ function ExcelPreview() {
 
 
 function WordPreview() {
-  const templates = [
-    "Exit Goals Statement",
-    "Business Overview",
-    "Organization Chart and Roles",
-    "Standard Operating Procedure",
-    "Key Employee Profile",
-    "Customer Summary",
-    "Vendor Register",
-    "Contract Index",
-    "Asset Inventory",
-    "Document Request List",
-    "Advisor Meeting Agenda",
-    "Risk Log",
-    "Transition Plan",
-    "Communication Plan",
-    "90-Day Action Plan",
-  ];
-
   return (
     <Preview label="15 Editable Word Templates">
       <div className="min-h-[420px] bg-white p-5 text-xs">
@@ -311,16 +279,19 @@ function WordPreview() {
 
         <div className="mt-4 rounded bg-blue-50 p-3">
           <p className="font-bold text-blue-900">
-            Business Exit Planning Worksheet
+            Exit Objectives Brief — sample fields
           </p>
           <p className="mt-2 text-gray-600">
-            Company Name: __________________________
+            Company / business unit: __________________
           </p>
           <p className="mt-2 text-gray-600">
-            Ownership Structure: ____________________
+            Potential transition horizon: ______________
           </p>
           <p className="mt-2 text-gray-600">
-            Preferred Exit Timeline: _________________
+            Primary objective: _______________________
+          </p>
+          <p className="mt-2 text-gray-600">
+            Non-negotiable outcomes: __________________
           </p>
         </div>
 
@@ -343,7 +314,7 @@ function WordPreview() {
         </div>
 
         <p className="mt-4 text-gray-500">
-          Illustrative preview. Editable document files are separate product assets.
+          Preview of the 15 editable worksheets and planning templates included in the combined Word document.
         </p>
       </div>
     </Preview>
