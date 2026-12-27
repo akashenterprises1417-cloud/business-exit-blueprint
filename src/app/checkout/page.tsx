@@ -11,12 +11,12 @@ export default function CheckoutPage() {
           Review Your Order
         </h1>
         <p className="mt-3 text-slate-400">
-          Review your Business Exit Blueprint package.
+          Review your Venture Exit Pro package.
         </p>
 
         <section className="mt-10 rounded-2xl border border-slate-700 bg-slate-900 p-7">
           <h2 className="text-xl font-semibold">
-            Business Exit Blueprint — USA Edition
+            Venture Exit Pro — USA Edition
           </h2>
 
           <p className="mt-3 text-sm leading-6 text-slate-400">
@@ -57,7 +57,7 @@ export default function CheckoutPage() {
         </button>
 
         <p className="mt-5 text-center text-xs text-slate-500">
-          Business Exit Blueprint | USA Edition
+          Venture Exit Pro | USA Edition
         </p>
       </div>
     </main>

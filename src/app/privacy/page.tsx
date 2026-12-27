@@ -11,7 +11,7 @@ export default function PrivacyPage() {
 
         <h1 className="mt-10 text-4xl font-bold">Privacy Policy</h1>
         <p className="mt-3 text-sm text-slate-400">
-          Business Exit Blueprint | Last updated: December 26, 2026
+          Venture Exit Pro | Last updated: December 26, 2026
         </p>
 
         <div className="mt-8 space-y-8 leading-7 text-slate-300">
@@ -21,7 +21,7 @@ export default function PrivacyPage() {
             </h2>
             <p>
               This Privacy Policy explains how [Business Legal Name]
-              ("we", "our" or "us"), operating the Business Exit Blueprint
+              ("we", "our" or "us"), operating the Venture Exit Pro
               website, handles information when visitors use our website.
             </p>
           </section>
@@ -143,7 +143,7 @@ export default function PrivacyPage() {
         </div>
 
         <div className="mt-10 border-t border-slate-700 pt-6 text-sm text-slate-500">
-          Business Exit Blueprint™ — USA Owner Edition
+          Venture Exit Pro™ — USA Owner Edition
         </div>
       </article>
     </main>

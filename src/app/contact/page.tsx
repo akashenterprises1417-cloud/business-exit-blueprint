@@ -17,7 +17,7 @@ export default function ContactPage() {
         </h1>
 
         <p className="mt-4 leading-7 text-slate-400">
-          Have a question about Business Exit Blueprint?
+          Have a question about Venture Exit Pro?
           Find our support contact information below.
         </p>
 
@@ -68,7 +68,7 @@ export default function ContactPage() {
                 href="https://business-exit-blueprint-cu88.vercel.app"
                 className="mt-1 inline-block text-blue-400 hover:underline"
               >
-                Business Exit Blueprint
+                Venture Exit Pro
               </a>
             </div>
           </div>
@@ -86,7 +86,7 @@ export default function ContactPage() {
         </section>
 
         <p className="mt-10 text-center text-sm text-slate-500">
-          Business Exit Blueprint™ — USA Owner Edition
+          Venture Exit Pro™ — USA Owner Edition
         </p>
       </div>
     </main>

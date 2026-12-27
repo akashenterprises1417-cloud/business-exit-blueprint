@@ -9,14 +9,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
 
   title: {
-    default: "Business Exit Blueprint | US Small Business Exit Planning Toolkit",
-    template: "%s | Business Exit Blueprint",
+    default: "Venture Exit Pro | US Small Business Exit Planning Toolkit",
+    template: "%s | Venture Exit Pro",
   },
 
   description:
     "Explore an educational business exit planning toolkit for US small business owners, including a PDF master guide, Excel readiness workbook, and 15 editable Word templates.",
 
-  applicationName: "Business Exit Blueprint",
+  applicationName: "Venture Exit Pro",
 
   keywords: [
     "business exit planning",
@@ -28,18 +28,18 @@ export const metadata: Metadata = {
   ],
 
   openGraph: {
-    title: "Business Exit Blueprint",
+    title: "Venture Exit Pro",
     description:
       "Organize your business records and prepare for future exit planning with a practical educational toolkit.",
     url: BASE_URL,
-    siteName: "Business Exit Blueprint",
+    siteName: "Venture Exit Pro",
     locale: "en_US",
     type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Business Exit Blueprint",
+    title: "Venture Exit Pro",
     description:
       "An educational exit planning toolkit for US small business owners.",
   },

@@ -14,7 +14,7 @@ export default function TermsPage() {
         </h1>
 
         <p className="mt-3 text-sm text-slate-400">
-          Business Exit Blueprint | Last updated: December 26, 2026
+          Venture Exit Pro | Last updated: December 26, 2026
         </p>
 
         <div className="mt-8 space-y-8 leading-7 text-slate-300">
@@ -24,7 +24,7 @@ export default function TermsPage() {
             </h2>
             <p>
               These Terms & Conditions apply to your use of the
-              Business Exit Blueprint website, operated by
+              Venture Exit Pro website, operated by
               [Business Legal Name] ("we", "our" or "us").
               By accessing this website, you agree to these terms.
             </p>
@@ -35,7 +35,7 @@ export default function TermsPage() {
               2. Website Purpose
             </h2>
             <p>
-              Business Exit Blueprint provides educational
+              Venture Exit Pro provides educational
               information and organizational tools intended to
               help business owners prepare records, document
               operations and understand business transition topics.
@@ -171,7 +171,7 @@ export default function TermsPage() {
         </div>
 
         <div className="mt-10 border-t border-slate-700 pt-6 text-sm text-slate-500">
-          Business Exit Blueprint™ — USA Owner Edition
+          Venture Exit Pro™ — USA Owner Edition
         </div>
       </article>
     </main>

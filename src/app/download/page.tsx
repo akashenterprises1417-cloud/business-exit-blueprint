@@ -20,7 +20,7 @@ export default function DownloadPage() {
           </h1>
 
           <p className="mt-3 text-slate-400">
-            Business Exit Blueprint — USA Edition
+            Venture Exit Pro — USA Edition
           </p>
 
           <div className="mt-7 rounded-xl border border-amber-500/40 bg-amber-500/10 p-5">

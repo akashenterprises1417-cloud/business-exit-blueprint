@@ -14,7 +14,7 @@ export default function RefundPolicyPage() {
         </h1>
 
         <p className="mt-3 text-sm text-slate-400">
-          Business Exit Blueprint | Last updated: December 26, 2026
+          Venture Exit Pro | Last updated: December 26, 2026
         </p>
 
         <div className="mt-8 space-y-8 leading-7 text-slate-300">
@@ -23,7 +23,7 @@ export default function RefundPolicyPage() {
               1. Current Website Status
             </h2>
             <p>
-              Business Exit Blueprint is currently operating as
+              Venture Exit Pro is currently operating as
               an informational product-preview website.
               Online checkout, order acceptance and payment
               processing are not currently active.
@@ -95,7 +95,7 @@ export default function RefundPolicyPage() {
         </div>
 
         <div className="mt-10 border-t border-slate-700 pt-6 text-sm text-slate-500">
-          Business Exit Blueprint™ — USA Owner Edition
+          Venture Exit Pro™ — USA Owner Edition
         </div>
       </article>
     </main>

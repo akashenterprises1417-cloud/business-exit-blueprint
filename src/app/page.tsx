@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
@@ -132,7 +132,7 @@ function Brand() {
     <a
       href="#top"
       className="flex items-center gap-3 font-serif text-lg text-white"
-      aria-label="Business Exit Blueprint home"
+      aria-label="Venture Exit Pro home"
     >
       <img
         src="/icon.svg"
@@ -142,8 +142,8 @@ function Brand() {
         height={44}
       />
       <span>
-        Business Exit
-        <span className="text-gold"> Blueprint™</span>
+        Venture Exit
+        <span className="text-gold"> Pro™</span>
       </span>
     </a>
   );
@@ -216,7 +216,7 @@ function ExcelPreview() {
     <Preview label="Financial Readiness Workbook — 10 Worksheets">
       <div className="min-h-[420px] bg-white text-xs">
         <div className="bg-navy p-3 text-sm font-bold text-white">
-          BUSINESS EXIT BLUEPRINT — FINANCIAL READINESS WORKBOOK
+          VENTURE EXIT PRO — FINANCIAL READINESS WORKBOOK
         </div>
 
         <div className="p-4">
@@ -267,7 +267,7 @@ function WordPreview() {
       <div className="min-h-[420px] bg-white p-5 text-xs">
         <div className="border-b-4 border-blue-800 pb-3">
           <p className="text-sm font-bold text-blue-800">
-            BUSINESS EXIT BLUEPRINT
+            VENTURE EXIT PRO
           </p>
           <p className="mt-1 text-lg font-bold text-navy">
             Editable Planning Templates
@@ -378,7 +378,7 @@ export default function Home() {
 <Section
   id="product"
   title="PDF Master Guide — Preview"
-  intro="Explore sample pages from the Business Exit Blueprint Master Guide."
+  intro="Explore sample pages from the Venture Exit Pro Master Guide."
   tone="bg-mist"
 >
   <PdfPreview />
@@ -488,7 +488,7 @@ export default function Home() {
 
         <aside id="disclaimer" aria-label="Educational disclaimer" className="bg-mist px-5 py-10">
           <p className="mx-auto max-w-6xl text-sm leading-7">
-            Educational disclaimer: Business Exit Blueprint™ provides general educational
+            Educational disclaimer: Venture Exit Pro™ provides general educational
             material only. It is not legal, accounting, tax, financial or valuation advice,
             and it does not guarantee a sale, a valuation increase or any financial outcome.
             Consult qualified professionals about your circumstances.
@@ -511,7 +511,7 @@ export default function Home() {
 <a href="/refund-policy" className="hover:text-gold">Refund Policy</a>
 <a href="/contact" className="hover:text-gold">Contact & Support</a>
           </nav>
-          <p>© 2026 Business Exit Blueprint™</p>
+          <p>© 2026 Venture Exit Pro™</p>
         </div>
       </footer>
     </div>
