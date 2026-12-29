@@ -121,7 +121,7 @@ The updated version will be published on this page.
 Privacy questions or requests can be sent to:
 </p>
 <p className="mt-2">
-Business: [Business Legal Name]
+Business: Akash Enterprises
 <br />
 Email: [Privacy Contact Email]
 <br />
