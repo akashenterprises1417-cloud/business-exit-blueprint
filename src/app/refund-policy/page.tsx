@@ -85,11 +85,11 @@ export default function RefundPolicyPage() {
               For questions about this policy, contact:
             </p>
             <p className="mt-3">
-              Business: [Business Legal Name]
+              Business: Akash Enterprises
               <br />
-              Email: [Support Email]
+              Support Email: support@ventureexitpro.com
               <br />
-              Address: [Business Mailing Address]
+              Additional Email: info@ventureexitpro.com
             </p>
           </section>
         </div>

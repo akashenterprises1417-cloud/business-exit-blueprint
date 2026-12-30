@@ -25,7 +25,7 @@ export default function TermsPage() {
             <p>
               These Terms & Conditions apply to your use of the
               Venture Exit Pro website, operated by
-              [Business Legal Name] ("we", "our" or "us").
+              [Akash Enterprises] ("we", "our" or "us").
               By accessing this website, you agree to these terms.
             </p>
           </section>
@@ -84,7 +84,7 @@ export default function TermsPage() {
             <p>
               Website text, branding, original guides, workbook
               layouts and templates are owned by or licensed to
-              [Business Legal Name], subject to applicable rights.
+              [Akash Enterprises], subject to applicable rights.
             </p>
             <p className="mt-3">
               You may not reproduce, resell, redistribute,
@@ -134,7 +134,7 @@ export default function TermsPage() {
             </h2>
             <p>
               To the extent permitted by applicable law,
-              [Business Legal Name] is not responsible for
+              [Akash Enterprises] is not responsible for
               indirect or consequential losses arising from
               website use or reliance on general educational
               content.
@@ -161,11 +161,11 @@ export default function TermsPage() {
               11. Contact Information
             </h2>
             <p>
-              Business: [Business Legal Name]
+              Business: [Akash Enterprises]
               <br />
-              Email: [Business Contact Email]
+              Email: [support@businessexitblueprint.com]
               <br />
-              Address: [Business Mailing Address]
+              Address: [support@businessexitblueprint.com]
             </p>
           </section>
         </div>
