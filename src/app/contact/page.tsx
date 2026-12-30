@@ -9,11 +9,11 @@ export default function ContactPage() {
           href="/"
           className="text-sm text-slate-400 hover:text-white"
         >
-          ← Back to Home
+          &larr; Back to Home
         </Link>
 
         <h1 className="mt-10 text-4xl font-bold">
-          Contact & Support
+          Contact &amp; Support
         </h1>
 
         <p className="mt-4 leading-7 text-slate-400">
@@ -38,7 +38,7 @@ export default function ContactPage() {
                 Business Name
               </p>
               <p className="mt-1 font-medium">
-                [Business Legal Name]
+                Akash Enterprises
               </p>
             </div>
 
@@ -46,18 +46,24 @@ export default function ContactPage() {
               <p className="text-sm text-slate-400">
                 Support Email
               </p>
-              <p className="mt-1 font-medium">
-                [Support Email Address]
-              </p>
+              <a
+                href="mailto:support@ventureexitpro.com"
+                className="mt-1 inline-block font-medium text-blue-400 hover:underline"
+              >
+                support@ventureexitpro.com
+              </a>
             </div>
 
             <div>
               <p className="text-sm text-slate-400">
-                Business Address
+                Additional Email
               </p>
-              <p className="mt-1 font-medium">
-                [Business Mailing Address]
-              </p>
+              <a
+                href="mailto:info@ventureexitpro.com"
+                className="mt-1 inline-block font-medium text-blue-400 hover:underline"
+              >
+                info@ventureexitpro.com
+              </a>
             </div>
 
             <div>
@@ -65,7 +71,7 @@ export default function ContactPage() {
                 Website
               </p>
               <a
-                href="https://business-exit-blueprint-cu88.vercel.app"
+                href="https://business-exit-blueprint-git-staging-download-tests-akash-039b.vercel.app"
                 className="mt-1 inline-block text-blue-400 hover:underline"
               >
                 Venture Exit Pro
@@ -86,7 +92,7 @@ export default function ContactPage() {
         </section>
 
         <p className="mt-10 text-center text-sm text-slate-500">
-          Venture Exit Pro™ — USA Owner Edition
+          Venture Exit Pro&trade; &mdash; USA Owner Edition
         </p>
       </div>
     </main>
