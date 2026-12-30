@@ -6,11 +6,11 @@ export default function TermsPage() {
     <main className="min-h-screen bg-slate-950 px-5 py-16 text-white">
       <article className="mx-auto max-w-4xl">
         <Link href="/" className="text-sm text-slate-400 hover:text-white">
-          ← Back to Home
+          &larr; Back to Home
         </Link>
 
         <h1 className="mt-10 text-4xl font-bold">
-          Terms & Conditions
+          Terms &amp; Conditions
         </h1>
 
         <p className="mt-3 text-sm text-slate-400">
@@ -23,9 +23,9 @@ export default function TermsPage() {
               1. About These Terms
             </h2>
             <p>
-              These Terms & Conditions apply to your use of the
+              These Terms &amp; Conditions apply to your use of the
               Venture Exit Pro website, operated by
-              [Akash Enterprises] ("we", "our" or "us").
+              Akash Enterprises (&quot;we&quot;, &quot;our&quot; or &quot;us&quot;).
               By accessing this website, you agree to these terms.
             </p>
           </section>
@@ -84,7 +84,7 @@ export default function TermsPage() {
             <p>
               Website text, branding, original guides, workbook
               layouts and templates are owned by or licensed to
-              [Akash Enterprises], subject to applicable rights.
+              Akash Enterprises, subject to applicable rights.
             </p>
             <p className="mt-3">
               You may not reproduce, resell, redistribute,
@@ -134,7 +134,7 @@ export default function TermsPage() {
             </h2>
             <p>
               To the extent permitted by applicable law,
-              [Akash Enterprises] is not responsible for
+              Akash Enterprises is not responsible for
               indirect or consequential losses arising from
               website use or reliance on general educational
               content.
@@ -161,17 +161,17 @@ export default function TermsPage() {
               11. Contact Information
             </h2>
             <p>
-              Business: [Akash Enterprises]
+              Business: Akash Enterprises
               <br />
-              Email: [support@businessexitblueprint.com]
+              Support Email: support@ventureexitpro.com
               <br />
-              Address: [support@businessexitblueprint.com]
+              Additional Email: info@ventureexitpro.com
             </p>
           </section>
         </div>
 
         <div className="mt-10 border-t border-slate-700 pt-6 text-sm text-slate-500">
-          Venture Exit Pro™ — USA Owner Edition
+          Venture Exit Pro&trade; &mdash; USA Owner Edition
         </div>
       </article>
     </main>
