@@ -1,3 +1,4 @@
+﻿import CheckoutForm from './checkout-form'
 
 export default function CheckoutPage() {
   return (
@@ -10,6 +11,7 @@ export default function CheckoutPage() {
         <h1 className="mt-8 text-4xl font-bold">
           Review Your Order
         </h1>
+
         <p className="mt-3 text-slate-400">
           Review your Venture Exit Pro package.
         </p>
@@ -37,29 +39,21 @@ export default function CheckoutPage() {
           </div>
         </section>
 
-        <section className="mt-6 rounded-2xl border border-amber-500/40 bg-amber-500/10 p-6">
-          <h2 className="font-semibold text-amber-300">
-            Payment setup pending
+        <section className="mt-6 rounded-2xl border border-blue-500/30 bg-blue-500/10 p-5">
+          <h2 className="font-semibold text-blue-300">
+            PayPal Sandbox Testing
           </h2>
           <p className="mt-2 text-sm leading-6 text-slate-300">
-            Secure payment processing has not been activated.
-            An authorized adult must complete and verify the
-            payment-provider setup before real orders can be accepted.
+            This checkout is for testing only. No real payment will be collected.
           </p>
         </section>
 
-        <button
-          type="button"
-          disabled
-          className="mt-7 w-full cursor-not-allowed rounded-xl bg-slate-700 px-6 py-4 font-semibold text-slate-400"
-        >
-          Checkout temporarily unavailable
-        </button>
+        <CheckoutForm />
 
-        <p className="mt-5 text-center text-xs text-slate-500">
+        <p className="mt-8 text-center text-xs text-slate-500">
           Venture Exit Pro | USA Edition
         </p>
       </div>
     </main>
-  );
+  )
 }

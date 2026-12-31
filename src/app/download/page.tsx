@@ -1,14 +1,10 @@
-
 import Link from "next/link";
 
 export default function DownloadPage() {
   return (
     <main className="min-h-screen bg-slate-950 px-5 py-16 text-white">
       <div className="mx-auto max-w-2xl">
-        <Link
-          href="/"
-          className="text-sm text-slate-400 hover:text-white"
-        >
+        <Link href="/" className="text-sm text-slate-400 hover:text-white">
           ← Back to Home
         </Link>
 
@@ -31,8 +27,8 @@ export default function DownloadPage() {
             <p className="mt-2 text-sm leading-6 text-slate-300">
               This is a preview page. No order or payment has been
               verified, so the product file is not available here.
-              Secure downloads will require an authorized adult
-              to configure and verify the payment and access system.
+              Secure downloads require an authorized adult to configure
+              and verify the payment and access system.
             </p>
           </div>
 
